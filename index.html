@@ -4,18 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>신화공인중개사사무소 · 부동산 상담 | 논현동</title>
-<meta name="description" content="강남·논현동 부동산 상담. 체크하고 성함·연락처만 남기면 이상호 실장에게 바로 접수됩니다. 신화공인중개사사무소.">
+<meta name="description" content="강남·논현동 부동산 상담. 항목을 고르고 연락처만 남기면 이상호 실장에게 바로 접수됩니다. 신화공인중개사사무소.">
 <meta name="theme-color" content="#0F2744">
 <meta property="og:type" content="website">
 <meta property="og:title" content="신화공인중개사사무소 · 부동산 상담">
-<meta property="og:description" content="체크하고 성함·연락처만 남기면 이상호 실장에게 바로 접수됩니다. 서울 강남구 논현동 195번지 1층, 신화공인중개사사무소.">
+<meta property="og:description" content="항목을 고르고 연락처만 남기면 이상호 실장에게 바로 접수됩니다. 서울 강남구 논현동 195번지 1층, 신화공인중개사사무소.">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2744'/%3E%3Cpath d='M20 46V26l12-8 12 8v20' fill='none' stroke='%23C8A45C' stroke-width='3.2' stroke-linejoin='round'/%3E%3Cpath d='M28 46V36h8v10' fill='none' stroke='%23C8A45C' stroke-width='3.2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root{
     --navy:#0F2744;
     --navy-deep:#0A1C33;
-    --navy-soft:#17375C;
     --gold:#C8A45C;
     --ink:#111C2C;
     --text:#42526A;
@@ -24,8 +23,8 @@
     --line-soft:#EDF1F6;
     --bg:#EDF1F6;
     --red:#C0392B;
-    --radius:22px;
-    --shadow:0 18px 44px rgba(15,39,68,.10), 0 2px 6px rgba(15,39,68,.04);
+    --radius:18px;
+    --shadow:0 16px 38px rgba(15,39,68,.10), 0 2px 6px rgba(15,39,68,.04);
   }
   *,*::before,*::after{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -33,7 +32,7 @@
     margin:0;padding:0;
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",Roboto,sans-serif;
     background:var(--bg);color:var(--text);
-    font-size:16px;line-height:1.6;
+    font-size:16px;line-height:1.55;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
   }
@@ -48,376 +47,279 @@
 
   /* ---------- layout ---------- */
   .shell{
-    width:100%;max-width:1160px;margin:0 auto;
-    padding:26px 22px 56px;
-    display:grid;grid-template-columns:384px minmax(0,1fr);gap:24px;
+    width:100%;max-width:1080px;margin:0 auto;
+    padding:24px 22px 48px;
+    display:grid;grid-template-columns:344px minmax(0,1fr);gap:20px;
     align-items:start;
   }
 
   /* ---------- brand panel ---------- */
   .brand{
-    position:sticky;top:24px;
+    position:sticky;top:22px;
     border-radius:var(--radius);
     background:
-      radial-gradient(360px 360px at 96% 2%,rgba(86,146,215,.30),rgba(86,146,215,0) 70%),
-      radial-gradient(300px 300px at 108% 104%,rgba(200,164,92,.12),rgba(200,164,92,0) 72%),
+      radial-gradient(320px 320px at 96% 2%,rgba(86,146,215,.28),rgba(86,146,215,0) 70%),
+      radial-gradient(260px 260px at 108% 104%,rgba(200,164,92,.12),rgba(200,164,92,0) 72%),
       linear-gradient(165deg,#173A64 0%,#0F2744 44%,#091A2F 100%);
-    color:#fff;padding:38px 32px 34px;
+    color:#fff;padding:26px 24px 22px;
     overflow:hidden;
-    display:flex;flex-direction:column;gap:24px;
-    box-shadow:0 22px 50px rgba(9,26,47,.28);
+    display:flex;flex-direction:column;gap:12px;
+    box-shadow:0 20px 44px rgba(9,26,47,.26);
   }
 
-  .logo{display:flex;align-items:center;gap:11px}
+  .logo{display:flex;align-items:center;gap:9px}
   .logo .mark{
-    width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+    width:32px;height:32px;flex:0 0 32px;border-radius:9px;
     border:1px solid rgba(200,164,92,.55);background:rgba(200,164,92,.10);
     display:flex;align-items:center;justify-content:center
   }
-  .logo .mark svg{width:21px;height:21px}
-  .logo-txt{display:flex;flex-direction:column;line-height:1.35}
-  .logo-name{font-size:14.5px;font-weight:700;letter-spacing:-.01em;color:#fff}
-  .logo-sub{font-size:11.5px;color:rgba(255,255,255,.56);letter-spacing:.02em}
-
-  .hero-eyebrow{
-    display:flex;align-items:center;gap:9px;
-    font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
-    color:rgba(255,255,255,.52);font-weight:600
-  }
-  .hero-eyebrow::before{content:"";width:22px;height:1px;background:var(--gold);opacity:.85}
+  .logo .mark svg{width:18px;height:18px}
+  .logo-txt{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+  .logo-name{font-size:13.5px;font-weight:700;letter-spacing:-.01em;color:#fff;white-space:nowrap}
+  .logo-sub{font-size:11.5px;color:rgba(255,255,255,.58);letter-spacing:.01em}
 
   .brand h1{
-    margin:0;font-size:clamp(27px,3.6vw,37px);line-height:1.3;letter-spacing:-.025em;
+    margin:2px 0 0;font-size:clamp(23px,2.9vw,30px);line-height:1.28;letter-spacing:-.03em;
     color:#fff;font-weight:700;word-break:keep-all
   }
+  .brand h1 em{font-style:normal;color:var(--gold)}
   .brand .lead{
-    margin:0;font-size:14.5px;line-height:1.72;color:rgba(255,255,255,.70);
+    margin:0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);
     word-break:keep-all;letter-spacing:-.01em
   }
-  .brand .lead strong{color:#fff;font-weight:600}
 
-  .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
   .qb{
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
-    min-height:68px;padding:10px 4px;border-radius:14px;
-    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
-    color:#fff;text-decoration:none;font-size:12.5px;font-weight:600;letter-spacing:-.01em;
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    min-height:44px;padding:0 4px;border-radius:11px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);
+    color:#fff;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:-.02em;
     transition:background .16s ease,border-color .16s ease,transform .16s ease;
-    text-align:center;line-height:1.25;cursor:pointer;font-family:inherit
+    text-align:center;line-height:1.2;cursor:pointer;font-family:inherit;white-space:nowrap
   }
-  .qb:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.3)}
-  .qb:active{transform:scale(.985)}
-  .qb svg{width:19px;height:19px;opacity:.92}
-  .qb small{display:block;font-size:10px;font-weight:500;color:rgba(255,255,255,.5);letter-spacing:0}
+  .qb:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.32)}
+  .qb:active{transform:scale(.98)}
+  .qb svg{width:16px;height:16px;flex:0 0 16px;opacity:.9}
 
-  .divider{height:1px;background:rgba(255,255,255,.13);margin:0}
-
-  .brand-more{margin:0}
+  .brand-more{margin:2px 0 0;border-top:1px solid rgba(255,255,255,.13)}
   .brand-more > summary{
-    display:none;list-style:none;cursor:pointer;
-    padding:13px 0 4px;border-top:1px solid rgba(255,255,255,.13);
-    font-size:12.5px;font-weight:600;color:rgba(255,255,255,.74);letter-spacing:-.01em
+    display:block;list-style:none;cursor:pointer;
+    padding:11px 0 2px;
+    font-size:12px;font-weight:600;color:rgba(255,255,255,.72);letter-spacing:-.01em
   }
   .brand-more > summary::-webkit-details-marker{display:none}
-  .brand-more > summary::after{content:"▾";float:right;font-size:12px;opacity:.65;transition:transform .2s}
+  .brand-more > summary::after{content:"▾";float:right;font-size:11px;opacity:.6;transition:transform .2s}
   .brand-more[open] > summary::after{transform:rotate(180deg)}
-  .brand-more-body{display:flex;flex-direction:column;gap:18px;padding-top:18px}
-  .info{display:flex;flex-direction:column;gap:15px;margin:0}
-  .info-row{display:flex;gap:11px;align-items:flex-start}
-  .info-row svg{width:16px;height:16px;flex:0 0 16px;margin-top:3px;opacity:.62}
-  .info-lab{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.42);font-weight:600;margin-bottom:2px}
-  .info-val{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.88);word-break:keep-all;letter-spacing:-.01em}
-  .info-val em{font-style:normal;color:rgba(255,255,255,.55);font-size:12.5px;display:block;margin-top:1px}
+  .brand-more-body{display:flex;flex-direction:column;gap:12px;padding-top:12px}
+  .info{display:flex;flex-direction:column;gap:10px;margin:0}
+  .info-row{display:flex;gap:9px;align-items:flex-start}
+  .info-row svg{width:14px;height:14px;flex:0 0 14px;margin-top:3px;opacity:.6}
+  .info-lab{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.42);font-weight:600;margin-bottom:1px}
+  .info-val{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.86);word-break:keep-all;letter-spacing:-.01em}
+  .info-val em{font-style:normal;color:rgba(255,255,255,.52);font-size:11.5px;display:block;margin-top:1px}
   .map-link{
-    display:inline-flex;align-items:center;gap:4px;margin-top:5px;
-    font-size:12px;font-weight:600;color:var(--gold);text-decoration:none;
+    display:inline-flex;align-items:center;gap:3px;margin-top:3px;
+    font-size:11.5px;font-weight:600;color:var(--gold);text-decoration:none;
     border-bottom:1px solid rgba(200,164,92,.45);padding-bottom:1px
   }
-  .map-link:hover{border-color:var(--gold)}
-
-  .badges{display:flex;flex-wrap:wrap;gap:6px}
-  .badge{
-    font-size:10.5px;letter-spacing:.02em;color:rgba(255,255,255,.66);
-    border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 9px;white-space:nowrap
-  }
-
-  .channels{display:flex;flex-wrap:wrap;gap:6px 16px}
+  .meta-line{font-size:10.5px;letter-spacing:.02em;color:rgba(255,255,255,.46)}
+  .channels{display:flex;flex-wrap:wrap;gap:4px 12px}
   .channels a{
-    display:inline-flex;align-items:center;gap:4px;
-    font-size:12.5px;color:rgba(255,255,255,.62);text-decoration:none;transition:color .15s
+    display:inline-flex;align-items:center;gap:3px;
+    font-size:11.5px;color:rgba(255,255,255,.6);text-decoration:none;transition:color .15s
   }
   .channels a:hover{color:#fff}
-  .channels a span{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18)}
+  .channels a span{border-bottom:1px solid rgba(255,255,255,.18)}
 
   /* ---------- form panel ---------- */
   .panel{
     background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
-    padding:34px 36px 30px;min-width:0;
+    padding:26px 28px 24px;min-width:0;
   }
-  .panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-  .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-  .panel-head h2{
-    margin:6px 0 0;font-size:clamp(21px,2.4vw,25px);line-height:1.35;letter-spacing:-.025em;
+  .eyebrow{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .panel h2{
+    margin:4px 0 0;font-size:clamp(19px,2.2vw,22px);line-height:1.3;letter-spacing:-.03em;
     color:var(--ink);font-weight:700;word-break:keep-all
   }
-  .step-counter{
-    font-size:12px;font-weight:700;color:#93A2B6;letter-spacing:.08em;
-    font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:6px
-  }
-  .panel-sub{margin:10px 0 0;font-size:13.5px;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
 
-  .progress{margin-top:18px;display:flex;align-items:center;gap:12px}
-  .bar{flex:1;height:4px;border-radius:99px;background:#E7EDF5;overflow:hidden}
+  .progress{margin-top:12px;display:flex;align-items:center;gap:10px}
+  .bar{flex:1;height:3px;border-radius:99px;background:#E7EDF5;overflow:hidden}
   .bar > i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#1B4A7C,#0F2744);transition:width .3s ease}
-  .progress span{font-size:11.5px;font-weight:600;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .progress span{font-size:10.5px;font-weight:600;color:#93A2B6;white-space:nowrap;font-variant-numeric:tabular-nums}
 
-  .step{padding:24px 0 4px;border-top:1px solid var(--line-soft);margin-top:22px}
-  .step:first-of-type{border-top:0;margin-top:18px;padding-top:2px}
-  .step-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
-  .step-no{
-    font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--gold);
-    font-variant-numeric:tabular-nums;padding-top:2px
-  }
-  .step-title{margin:0;font-size:16.5px;font-weight:700;color:var(--ink);letter-spacing:-.015em}
-  .tag{font-size:10.5px;font-weight:700;border-radius:999px;padding:2.5px 8px;letter-spacing:0}
+  .step{padding:0;margin-top:14px}
+  .step-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:7px}
+  .step-head h3{margin:0;font-size:13px;font-weight:700;color:var(--ink);letter-spacing:-.015em}
+  .step-head .hint{font-size:10.5px;color:#9DAABD;letter-spacing:-.01em}
+  .tag{font-size:10px;font-weight:700;border-radius:999px;padding:1.5px 7px;letter-spacing:0;line-height:1.5}
   .tag.req{color:#9A6B14;background:#FBF3E1;border:1px solid #F1E0BC}
   .tag.opt{color:#7A8BA1;background:#F4F7FB;border:1px solid #E7ECF3}
-  .step-desc{margin:7px 0 13px;font-size:13px;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
 
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
   .chip{position:relative;display:inline-flex}
   .chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:2}
   .chip > span{
     display:inline-flex;align-items:center;justify-content:center;
-    min-height:45px;padding:0 16px;border:1px solid var(--line);border-radius:12px;
-    background:#fff;color:#2C3C52;font-size:14.5px;font-weight:500;letter-spacing:-.015em;
+    min-height:37px;padding:0 13px;border:1px solid var(--line);border-radius:10px;
+    background:#fff;color:#2C3C52;font-size:13.5px;font-weight:500;letter-spacing:-.02em;
     transition:background .14s,border-color .14s,color .14s,box-shadow .14s;
     white-space:nowrap;user-select:none
   }
   .chip input:checked + span{
     background:var(--navy);border-color:var(--navy);color:#fff;font-weight:600;
-    box-shadow:0 8px 16px rgba(15,39,68,.18)
+    box-shadow:0 6px 12px rgba(15,39,68,.16)
   }
   .chip input:focus-visible + span{outline:2px solid #2C6DB5;outline-offset:2px}
   .chip:hover input:not(:checked) + span{border-color:#B9C7DA;background:#FAFCFE}
 
-  .field{display:block;margin-top:14px}
-  .lab{display:block;font-size:12.5px;font-weight:700;color:#39495F;margin-bottom:6px;letter-spacing:-.01em}
-  .lab .soft{font-weight:500;color:#93A2B6;margin-left:4px}
+  .field{display:block;margin-top:8px}
+  .lab{display:block;font-size:11px;font-weight:700;color:#5A6B82;margin-bottom:3px;letter-spacing:-.01em}
+  .lab .star{color:#C0392B;margin-left:1px}
   .inp{
     width:100%;font-family:inherit;font-size:16px;color:var(--ink);
-    background:#fff;border:1px solid var(--line);border-radius:12px;
-    padding:13px 14px;min-height:50px;line-height:1.5;
+    background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:9px 11px;min-height:44px;line-height:1.4;
     transition:border-color .14s,box-shadow .14s;
     -webkit-appearance:none;appearance:none
   }
-  .inp::placeholder{color:#9DAABD}
+  .inp::placeholder{color:#A5B1C2;font-size:14px}
   .inp:focus{outline:none;border-color:#2C6DB5;box-shadow:0 0 0 3px rgba(44,109,181,.12)}
   select.inp{
-    padding-right:42px;cursor:pointer;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%236B7C93' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-    background-repeat:no-repeat;background-position:right 16px center;background-size:13px
+    padding-right:34px;cursor:pointer;
+    font-size:15px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%236B7C93' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 12px center;background-size:11px
   }
-  textarea.inp{min-height:112px;resize:vertical;line-height:1.68}
-  .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  textarea.inp{min-height:60px;resize:none;line-height:1.5;overflow:auto}
+  .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .grid2 .field{margin-top:0}
 
   .cond{
-    margin-top:14px;padding:15px 16px 17px;border:1px solid #E1E9F3;border-radius:14px;
+    margin-bottom:8px;padding:9px 10px 10px;border:1px solid #E1E9F3;border-radius:10px;
     background:#F7F9FC
   }
-  .cond-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2px}
-  .cond-head strong{font-size:13.5px;color:var(--navy);font-weight:700;letter-spacing:-.01em}
-  .cond-head .tag{font-size:10px}
-  .cond-note{margin:4px 0 2px;font-size:12px;color:#6B7C93;letter-spacing:-.01em;word-break:keep-all;line-height:1.55}
-  .cond .grid2{margin-top:10px}
+  .cond-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:5px}
+  .cond-head strong{font-size:11.5px;color:var(--navy);font-weight:700;letter-spacing:-.01em}
+  .cond-head .tag{font-size:9.5px;padding:1px 6px}
 
   .err{
-    display:none;margin:9px 0 0;font-size:12.5px;font-weight:600;color:var(--red);
-    align-items:center;gap:5px;letter-spacing:-.01em
+    display:none;margin:6px 0 0;font-size:11.5px;font-weight:600;color:var(--red);
+    align-items:center;gap:4px;letter-spacing:-.01em
   }
   .err.show{display:flex}
-  .err::before{content:"!";display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;background:#FBE9E7;color:var(--red);font-size:10px;font-weight:800;flex:0 0 15px}
-  .step.invalid .step-title{color:#A5342A}
+  .err::before{content:"!";display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;border-radius:50%;background:#FBE9E7;color:var(--red);font-size:9px;font-weight:800;flex:0 0 13px}
+  .step.invalid .step-head h3{color:#A5342A}
 
   .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    width:100%;min-height:54px;padding:0 18px;border-radius:14px;
-    font-family:inherit;font-size:16px;font-weight:700;letter-spacing:-.015em;
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    width:100%;min-height:50px;padding:0 16px;border-radius:12px;
+    font-family:inherit;font-size:15.5px;font-weight:700;letter-spacing:-.02em;
     border:1px solid transparent;cursor:pointer;text-decoration:none;
     transition:background .15s,border-color .15s,transform .12s,box-shadow .15s;
     -webkit-tap-highlight-color:transparent
   }
   .btn:active{transform:scale(.993)}
-  .btn svg{width:18px;height:18px;flex:0 0 18px}
-  .btn-primary{background:var(--navy);color:#fff;box-shadow:0 12px 24px rgba(15,39,68,.20)}
+  .btn svg{width:17px;height:17px;flex:0 0 17px}
+  .btn-primary{background:var(--navy);color:#fff;box-shadow:0 10px 20px rgba(15,39,68,.20)}
   .btn-primary:hover{background:#133052}
   .btn-line{background:#fff;color:var(--navy);border-color:#C8D5E4}
   .btn-line:hover{background:#F6F9FD;border-color:#A9BDD5}
   .btn-soft{background:#F3F7FC;color:var(--navy);border-color:#E1EAF4}
   .btn-soft:hover{background:#EAF1F9}
-  .btn-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .btn-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}
   .btn-row .btn{min-width:0}
-  .btn-row .btn svg{flex:0 0 18px}
-  .submit-wrap{margin-top:24px}
+  .submit-wrap{margin-top:16px}
   .form-note{
-    margin:11px 0 0;font-size:11.5px;color:#94A2B5;text-align:center;letter-spacing:-.01em;line-height:1.55
+    margin:8px 0 0;font-size:11px;color:#9BA8BA;text-align:center;letter-spacing:-.01em;line-height:1.5
   }
 
-  /* ---------- summary ---------- */
+  /* ---------- 결과 카드 ---------- */
   .result{
-    margin-top:18px;border:1px solid #DBE5F1;border-radius:16px;overflow:hidden;
+    margin-top:16px;border:1px solid #CFE5D8;border-radius:14px;overflow:hidden;
     background:#fff;animation:rise .28s ease both
   }
   @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-  .res-head{
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    padding:15px 18px;background:linear-gradient(180deg,#F4F8FD,#FBFCFE);
-    border-bottom:1px solid #E5EDF6
-  }
-  .res-head h3{margin:0;font-size:15px;font-weight:700;color:var(--navy);letter-spacing:-.015em}
-  .res-head .ok{
-    font-size:10.5px;font-weight:700;color:#1F6E45;background:#E9F6EF;border:1px solid #CFEADB;
-    border-radius:999px;padding:2px 8px;white-space:nowrap
-  }
-  .res-rows{margin:0;padding:8px 18px 12px}
-  .res-rows > div{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed #E9EFF6}
-  .res-rows > div:last-child{border-bottom:0}
-  .res-rows dt{flex:0 0 88px;font-size:12.5px;color:#8494A9;font-weight:600;letter-spacing:-.01em;padding-top:1px}
-  .res-rows dd{margin:0;flex:1;min-width:0;font-size:14px;color:var(--ink);font-weight:500;letter-spacing:-.015em;word-break:break-word;white-space:pre-wrap}
-  .res-actions{display:grid;gap:8px;padding:4px 18px 18px}
-  .stale{margin:0 18px 10px;font-size:11.5px;color:#9A6B14;display:none;letter-spacing:-.01em}
-  .stale.show{display:block}
-  .manual{margin:0 18px 16px}
-  .manual textarea{min-height:150px;font-size:13px;line-height:1.6}
-
-  /* ---------- 접수 완료 / 실패 카드 ---------- */
-  .req-mark{
-    display:inline-block;font-size:10px;font-weight:700;letter-spacing:0;vertical-align:1px;
-    color:#9A6B14;background:#FBF3E1;border:1px solid #F1E0BC;border-radius:999px;
-    padding:1px 6px;margin-left:5px
-  }
-  .inp.bad{border-color:#D8665A;box-shadow:0 0 0 3px rgba(192,57,43,.10)}
-  .btn[disabled]{opacity:.72;cursor:progress;box-shadow:none}
-  .btn[disabled]:active{transform:none}
-  .spin{
-    width:15px;height:15px;flex:0 0 15px;border-radius:50%;
-    border:2px solid rgba(255,255,255,.35);border-top-color:#fff;
-    animation:spin .7s linear infinite
-  }
-  @keyframes spin{to{transform:rotate(360deg)}}
-
-  .result{border-color:#CFE5D8}
   .result.fail{border-color:#F0D9D4}
   .done-top{
-    display:flex;gap:12px;align-items:flex-start;
-    padding:19px 18px 16px;
+    display:flex;gap:10px;align-items:flex-start;
+    padding:16px 15px 14px;
     background:linear-gradient(180deg,#F1FAF4,#FBFEFC);border-bottom:1px solid #DCEFE3
   }
   .done-ico{
-    width:36px;height:36px;flex:0 0 36px;border-radius:50%;
+    width:32px;height:32px;flex:0 0 32px;border-radius:50%;
     background:#1F6E45;color:#fff;display:flex;align-items:center;justify-content:center
   }
-  .done-ico svg{width:19px;height:19px}
-  .done-top h3{margin:1px 0 4px;font-size:16.5px;font-weight:700;color:#14512F;letter-spacing:-.02em;line-height:1.35;word-break:keep-all}
-  .done-top p{margin:0;font-size:13px;line-height:1.58;color:#406B55;letter-spacing:-.01em;word-break:keep-all}
+  .done-ico svg{width:17px;height:17px}
+  .done-top h3{margin:1px 0 3px;font-size:15.5px;font-weight:700;color:#14512F;letter-spacing:-.02em;line-height:1.35;word-break:keep-all}
+  .done-top p{margin:0;font-size:12.5px;line-height:1.5;color:#406B55;letter-spacing:-.01em;word-break:keep-all}
   .result.fail .done-top{background:linear-gradient(180deg,#FDF4F2,#FFFBFA);border-bottom-color:#F3DDD8}
   .result.fail .done-ico{background:#C0392B}
   .result.fail .done-top h3{color:#8E2A20}
   .result.fail .done-top p{color:#7A4A43}
   .res-cap{
-    margin:15px 18px 0;font-size:10.5px;font-weight:700;letter-spacing:.13em;
+    margin:13px 15px 0;font-size:10px;font-weight:700;letter-spacing:.13em;
     text-transform:uppercase;color:#93A2B6
   }
-  .res-cap + .res-rows{padding-top:2px}
-  .result .res-actions{padding-top:12px}
+  .res-rows{margin:0;padding:4px 15px 10px}
+  .res-rows > div{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed #E9EFF6}
+  .res-rows > div:last-child{border-bottom:0}
+  .res-rows dt{flex:0 0 78px;font-size:11.5px;color:#8494A9;font-weight:600;letter-spacing:-.01em;padding-top:1px}
+  .res-rows dd{margin:0;flex:1;min-width:0;font-size:13px;color:var(--ink);font-weight:500;letter-spacing:-.015em;word-break:break-word;white-space:pre-wrap}
+  .res-actions{display:grid;gap:7px;padding:2px 15px 15px}
+  .result .res-actions{padding-top:10px}
+  .stale{margin:0 15px 8px;font-size:11px;color:#9A6B14;display:none;letter-spacing:-.01em}
+  .stale.show{display:block}
+  .manual{margin:0 15px 14px}
+  .manual textarea{min-height:130px;font-size:12.5px;line-height:1.55}
 
-  .connect{
-    margin-top:26px;border-top:1px solid var(--line-soft);padding-top:20px
+  .req-mark{
+    display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:0;vertical-align:1px;
+    color:#9A6B14;background:#FBF3E1;border:1px solid #F1E0BC;border-radius:999px;
+    padding:1px 5px;margin-left:4px
   }
-  .connect h3{margin:0 0 3px;font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em}
-  .connect p{margin:0 0 12px;font-size:12.5px;color:var(--muted);letter-spacing:-.01em}
-  .connect-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  .cbtn{
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
-    min-height:72px;padding:10px 6px;border:1px solid var(--line);border-radius:13px;
-    background:#fff;color:var(--navy);text-decoration:none;cursor:pointer;
-    font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:-.01em;line-height:1.3;
-    transition:background .14s,border-color .14s;text-align:center
+  .inp.bad{border-color:#D8665A;box-shadow:0 0 0 3px rgba(192,57,43,.10)}
+  .btn[disabled]{opacity:.72;cursor:progress;box-shadow:none}
+  .btn[disabled]:active{transform:none}
+  .spin{
+    width:14px;height:14px;flex:0 0 14px;border-radius:50%;
+    border:2px solid rgba(255,255,255,.35);border-top-color:#fff;
+    animation:spin .7s linear infinite
   }
-  .cbtn:hover{background:#F7FAFD;border-color:#B9C9DC}
-  .cbtn svg{width:18px;height:18px;opacity:.8}
-  .cbtn small{font-size:10.5px;font-weight:500;color:#93A2B6;letter-spacing:0}
+  @keyframes spin{to{transform:rotate(360deg)}}
 
-  .foot{margin-top:24px;padding-top:16px;border-top:1px solid var(--line-soft);font-size:11.5px;line-height:1.75;color:#8D9BAE;letter-spacing:-.005em;word-break:keep-all}
+  .foot{margin-top:18px;padding-top:13px;border-top:1px solid var(--line-soft);font-size:10.5px;line-height:1.7;color:#93A0B2;letter-spacing:-.005em;word-break:keep-all}
   .foot b{color:#6E7E93;font-weight:600}
 
   /* ---------- toast ---------- */
   .toast{
-    position:fixed;left:50%;bottom:30px;transform:translate(-50%,14px);
-    background:#0F2036;color:#fff;font-size:14px;font-weight:600;letter-spacing:-.01em;
-    padding:12px 20px;border-radius:12px;box-shadow:0 14px 34px rgba(9,26,47,.35);
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);
+    background:#0F2036;color:#fff;font-size:13.5px;font-weight:600;letter-spacing:-.01em;
+    padding:11px 18px;border-radius:11px;box-shadow:0 14px 34px rgba(9,26,47,.35);
     opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;
-    z-index:120;max-width:calc(100vw - 40px);text-align:center;line-height:1.4
+    z-index:120;max-width:calc(100vw - 32px);text-align:center;line-height:1.4
   }
   .toast.show{opacity:1;transform:translate(-50%,0)}
 
-  /* ---------- mobile action bar ---------- */
-  .mbar{display:none}
-
   /* ---------- responsive ---------- */
   @media (max-width:980px){
-    .shell{grid-template-columns:minmax(0,1fr);gap:14px;padding:14px 14px 40px;max-width:720px}
-    .brand{position:static;padding:24px 22px 22px;gap:18px;border-radius:20px}
-    .brand h1{font-size:clamp(25px,7vw,32px)}
-    .brand .lead{font-size:14px;line-height:1.65}
-    .brand-more > summary{display:block}
-    .brand-more-body{padding-top:14px;gap:16px}
-    .panel{padding:26px 22px 24px;border-radius:20px}
-    .step{padding-top:20px;margin-top:18px}
-  }
-  @media (max-width:720px){
-    body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
-    .mbar{
-      display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;
-      position:fixed;left:0;right:0;bottom:0;z-index:100;
-      padding:9px 12px calc(9px + env(safe-area-inset-bottom));
-      background:rgba(255,255,255,.94);
-      -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
-      border-top:1px solid #E2E8F2;
-    }
-    .mbar a{
-      display:flex;align-items:center;justify-content:center;gap:7px;
-      min-height:48px;border-radius:12px;text-decoration:none;font-size:14.5px;font-weight:700;letter-spacing:-.01em
-    }
-    .mbar .m-call{background:var(--navy);color:#fff}
-    .mbar .m-sms{background:#F2F6FC;color:var(--navy);border:1px solid #DCE6F2}
-    .mbar svg{width:17px;height:17px}
-    .toast{bottom:calc(80px + env(safe-area-inset-bottom))}
-    .panel{padding:24px 18px 20px}
-    .step-counter{padding-top:2px;font-size:11px}
-    .chips{gap:7px}
-    .chip > span{padding:0 13px;min-height:44px;font-size:14px}
-    .connect-grid{gap:7px}
-    .cbtn{min-height:68px;font-size:12px}
+    .shell{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px 12px 30px;max-width:640px}
+    .brand{position:static;padding:18px 18px 16px;gap:10px;border-radius:16px}
+    .brand h1{font-size:clamp(22px,6vw,27px)}
+    .brand .lead{font-size:13px}
+    .panel{padding:20px 18px 18px;border-radius:16px}
   }
   @media (max-width:430px){
-    .shell{padding:12px 10px 32px}
-    .brand{padding:26px 18px 24px}
-    .panel{padding:22px 16px 18px}
-    .chip > span{padding:0 12px}
-    .grid2{grid-template-columns:minmax(0,1fr)}
-    .res-rows{padding:6px 14px 10px}
-    .res-rows dt{flex:0 0 78px;font-size:12px}
-    .res-rows dd{font-size:13.5px}
-    .res-head,.res-actions{padding-left:14px;padding-right:14px}
-    .stale,.manual{margin-left:14px;margin-right:14px}
-    .done-top{padding:17px 14px 14px;gap:10px}
-    .done-ico{width:32px;height:32px;flex:0 0 32px}
-    .done-ico svg{width:17px;height:17px}
-    .done-top h3{font-size:15.5px}
-    .res-cap{margin-left:14px;margin-right:14px}
-    .btn-row .btn{font-size:14.5px;gap:6px;padding:0 10px;white-space:nowrap}
-    .btn-row .btn svg{width:16px;height:16px;flex:0 0 16px}
+    .shell{padding:10px 9px 24px;gap:9px}
+    .brand{padding:16px 15px 14px;gap:9px}
+    .brand h1{font-size:23px}
+    .brand .lead{font-size:12.5px}
+    .qb{min-height:42px;font-size:12.5px;gap:4px}
+    .qb svg{width:15px;height:15px;flex:0 0 15px}
+    .panel{padding:18px 14px 16px}
+    .panel h2{font-size:19px}
+    .chip > span{padding:0 11px;font-size:13px;min-height:36px}
+    .grid2{gap:7px}
+    .inp{padding:8px 10px}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
@@ -429,7 +331,7 @@
 
 <div class="shell">
 
-  <!-- ============ 브랜드 / 사무소 정보 ============ -->
+  <!-- ============ 브랜드 / 사무실 안내 ============ -->
   <aside class="brand" aria-label="사무소 안내">
     <div class="logo">
       <span class="mark" aria-hidden="true">
@@ -441,237 +343,211 @@
       </span>
       <span class="logo-txt">
         <span class="logo-name">신화공인중개사사무소</span>
-        <span class="logo-sub">논현동 부동산 상담 · 이상호 실장</span>
+        <span class="logo-sub">이상호 실장</span>
       </span>
     </div>
 
-    <p class="hero-eyebrow">Shinhwa Realty · Since 2009</p>
+    <h1>부동산 상담,<br><em>30초</em> 접수</h1>
 
-    <h1>부동산 상담,<br>체크하고 연락처만<br>남기면 접수됩니다</h1>
-
-    <p class="lead">매수·매도·임대·임차, 목적과 관심 지역을 고르고 <strong>성함·연락처만 남겨 주세요.</strong> 이상호 실장에게 바로 접수되고, 확인 후 빠르게 연락드립니다.</p>
+    <p class="lead">선택 후 연락처만 남기시면 바로 접수됩니다.</p>
 
     <div class="quick" aria-label="빠른 연결">
       <a class="qb" href="tel:01031513821">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
-        전화 상담
-        <small>010-3151-3821</small>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
+        전화
       </a>
       <a class="qb" href="sms:01031513821">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.5-4.4A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14.2h4.5"/></svg>
-        문자 상담
-        <small>바로 보내기</small>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.5-4.4A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14.2h4.5"/></svg>
+        문자
       </a>
       <button class="qb" type="button" data-copy-kakao>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
-        카톡 ID 복사
-        <small>tkdgh3821</small>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
+        카톡 ID
       </button>
     </div>
 
-    <div class="divider" aria-hidden="true"></div>
-
     <details class="brand-more" id="brandMore" open>
-    <summary>사무소 정보 · 오시는 길 · 채널</summary>
-    <div class="brand-more-body">
+      <summary>사무소 정보 · 오시는 길</summary>
+      <div class="brand-more-body">
 
-    <div class="info">
-      <div class="info-row">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
-        <div>
-          <div class="info-lab">오시는 길</div>
-          <div class="info-val">서울 강남구 논현동 195번지 1층
-            <em>도로명 · 강남대로118길 70, 101호</em>
+        <div class="info">
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div>
+              <div class="info-lab">오시는 길</div>
+              <div class="info-val">논현동 195번지 1층
+                <em>강남대로118길 70, 101호</em>
+              </div>
+              <a class="map-link" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%85%BC%ED%98%84%EB%8F%99%20195" target="_blank" rel="noopener">지도 열기 ↗</a>
+            </div>
           </div>
-          <a class="map-link" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%85%BC%ED%98%84%EB%8F%99%20195" target="_blank" rel="noopener">네이버 지도로 열기 ↗</a>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>
+            <div>
+              <div class="info-lab">상담 시간</div>
+              <div class="info-val">월~토 10:00 – 19:00<em>일요일 휴무</em></div>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
+            <div>
+              <div class="info-lab">연락처</div>
+              <div class="info-val">010-3151-3821<em>사무실 02-3444-5666 · 카톡 tkdgh3821</em></div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="info-row">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>
-        <div>
-          <div class="info-lab">상담 시간</div>
-          <div class="info-val">월~토 10:00 – 19:00<em>일요일 휴무</em></div>
+
+        <div class="meta-line">등록번호 9250-11632 · SINCE 2009</div>
+
+        <div class="channels" aria-label="빌딩각 채널">
+          <a href="https://www.youtube.com/@buildinggak" target="_blank" rel="noopener"><span>유튜브 @buildinggak</span> ↗</a>
+          <a href="https://www.instagram.com/buildingguk/" target="_blank" rel="noopener"><span>인스타 @buildingguk</span> ↗</a>
+          <a href="https://blog.naver.com/sang_ho_kr" target="_blank" rel="noopener"><span>블로그</span> ↗</a>
         </div>
+
       </div>
-      <div class="info-row">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
-        <div>
-          <div class="info-lab">연락처</div>
-          <div class="info-val"><a href="tel:01031513821" style="text-decoration:none">010-3151-3821</a><em>사무실 02-3444-5666 · 카톡 tkdgh3821</em></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="badges">
-      <span class="badge">공인중개사 경력 2007~</span>
-      <span class="badge">등록번호 9250-11632</span>
-    </div>
-
-    <div class="channels" aria-label="빌딩각 채널">
-      <a href="https://www.youtube.com/@buildinggak" target="_blank" rel="noopener"><span>유튜브 @buildinggak</span> ↗</a>
-      <a href="https://www.instagram.com/buildingguk/" target="_blank" rel="noopener"><span>인스타 @buildingguk</span> ↗</a>
-      <a href="https://blog.naver.com/sang_ho_kr" target="_blank" rel="noopener"><span>네이버 블로그</span> ↗</a>
-    </div>
-
-    </div>
     </details>
   </aside>
 
   <!-- ============ 상담 폼 ============ -->
   <main class="panel" id="consult">
-    <div class="panel-head">
-      <div>
-        <div class="eyebrow">상담 신청</div>
-        <h2>어떤 상담이 필요하신가요?</h2>
-      </div>
-      <div class="step-counter" aria-hidden="true">01 – 05</div>
-    </div>
-    <p class="panel-sub">체크하고 연락처만 남기시면 이상호 실장에게 바로 접수됩니다.</p>
+    <div class="eyebrow">상담 신청</div>
+    <h2>어떤 상담이 필요하신가요?</h2>
 
     <div class="progress" aria-hidden="true">
       <div class="bar"><i id="barFill"></i></div>
-      <span id="progressText">필수 5개 중 0개 완료</span>
+      <span id="progressText">필수 4개 중 0개</span>
     </div>
 
     <form id="form" novalidate>
 
-      <!-- 01 -->
+      <!-- 상담 목적 -->
       <section class="step" id="step1" aria-labelledby="t1">
         <div class="step-head">
-          <span class="step-no">01</span>
-          <h3 class="step-title" id="t1">상담 목적</h3>
+          <h3 id="t1">상담 목적</h3>
           <span class="tag req">필수</span>
         </div>
-        <p class="step-desc">진행하실 거래를 하나 골라 주세요.</p>
         <div class="chips" role="radiogroup" aria-labelledby="t1">
           <label class="chip"><input type="radio" name="purpose" value="매수"><span>매수</span></label>
           <label class="chip"><input type="radio" name="purpose" value="매도"><span>매도</span></label>
-          <label class="chip"><input type="radio" name="purpose" value="임대"><span>임대(세 놓기)</span></label>
-          <label class="chip"><input type="radio" name="purpose" value="임차"><span>임차(구하기)</span></label>
-          <label class="chip"><input type="radio" name="purpose" value="건물 매각"><span>건물 매각</span></label>
-          <label class="chip"><input type="radio" name="purpose" value="투자상담"><span>투자상담</span></label>
+          <label class="chip"><input type="radio" name="purpose" value="임대"><span>임대</span></label>
+          <label class="chip"><input type="radio" name="purpose" value="임차"><span>임차</span></label>
+          <label class="chip"><input type="radio" name="purpose" value="건물 매각"><span>건물매각</span></label>
+          <label class="chip"><input type="radio" name="purpose" value="투자상담"><span>투자</span></label>
         </div>
         <p class="err" id="err1" role="alert">상담 목적을 선택해 주세요.</p>
       </section>
 
-      <!-- 02 -->
+      <!-- 매물 유형 -->
       <section class="step" id="step2" aria-labelledby="t2">
         <div class="step-head">
-          <span class="step-no">02</span>
-          <h3 class="step-title" id="t2">관심 매물 유형</h3>
+          <h3 id="t2">매물 유형</h3>
           <span class="tag req">필수</span>
         </div>
-        <p class="step-desc">거래하실 물건의 종류를 골라 주세요.</p>
         <div class="chips" role="radiogroup" aria-labelledby="t2">
           <label class="chip"><input type="radio" name="ptype" value="아파트"><span>아파트</span></label>
           <label class="chip"><input type="radio" name="ptype" value="빌딩"><span>빌딩</span></label>
           <label class="chip"><input type="radio" name="ptype" value="상가"><span>상가</span></label>
           <label class="chip"><input type="radio" name="ptype" value="사무실"><span>사무실</span></label>
           <label class="chip"><input type="radio" name="ptype" value="오피스텔"><span>오피스텔</span></label>
-          <label class="chip"><input type="radio" name="ptype" value="다세대·다가구"><span>다세대·다가구</span></label>
+          <label class="chip"><input type="radio" name="ptype" value="다세대·다가구"><span>다세대</span></label>
           <label class="chip"><input type="radio" name="ptype" value="토지"><span>토지</span></label>
         </div>
-        <p class="err" id="err2" role="alert">관심 매물 유형을 선택해 주세요.</p>
+        <p class="err" id="err2" role="alert">매물 유형을 선택해 주세요.</p>
       </section>
 
-      <!-- 03 -->
+      <!-- 관심 지역 -->
       <section class="step" id="step3" aria-labelledby="t3">
         <div class="step-head">
-          <span class="step-no">03</span>
-          <h3 class="step-title" id="t3">관심 지역</h3>
+          <h3 id="t3">관심 지역</h3>
           <span class="tag req">필수</span>
+          <span class="hint">복수 선택 가능</span>
         </div>
-        <p class="step-desc">복수 선택 가능합니다. 목록에 없는 지역은 아래에 적어 주세요.</p>
         <div class="chips" role="group" aria-labelledby="t3">
-          <label class="chip"><input type="checkbox" name="region" value="강남구"><span>강남구</span></label>
-          <label class="chip"><input type="checkbox" name="region" value="송파구"><span>송파구</span></label>
-          <label class="chip"><input type="checkbox" name="region" value="서초구"><span>서초구</span></label>
-          <label class="chip"><input type="checkbox" name="region" value="용산구"><span>용산구</span></label>
-          <label class="chip"><input type="checkbox" name="region" value="성동구"><span>성동구</span></label>
+          <label class="chip"><input type="checkbox" name="region" value="강남구"><span>강남</span></label>
+          <label class="chip"><input type="checkbox" name="region" value="송파구"><span>송파</span></label>
+          <label class="chip"><input type="checkbox" name="region" value="서초구"><span>서초</span></label>
+          <label class="chip"><input type="checkbox" name="region" value="용산구"><span>용산</span></label>
+          <label class="chip"><input type="checkbox" name="region" value="성동구"><span>성동</span></label>
         </div>
         <label class="field" for="areaDetail">
-          <span class="lab">동·상세 지역 <span class="soft">선택</span></span>
-          <input class="inp" id="areaDetail" type="text" inputmode="text" placeholder="예: 논현동, 잠실동" autocomplete="off">
+          <input class="inp" id="areaDetail" type="text" inputmode="text" placeholder="동·상세 지역 (선택) 예: 논현동" autocomplete="off">
         </label>
         <p class="err" id="err3" role="alert">관심 지역을 하나 이상 선택해 주세요.</p>
       </section>
 
-      <!-- 04 -->
+      <!-- 성함 · 연락처 -->
       <section class="step" id="step4" aria-labelledby="t4">
         <div class="step-head">
-          <span class="step-no">04</span>
-          <h3 class="step-title" id="t4">성함 · 연락처</h3>
+          <h3 id="t4">연락처</h3>
           <span class="tag req">필수</span>
+          <span class="hint">성함은 선택</span>
         </div>
-        <p class="step-desc">회신드릴 곳입니다. 휴대전화 번호나 카톡 ID 중 편한 것으로 적어 주세요.</p>
-
         <div class="grid2">
-          <label class="field" for="name" style="margin-top:0">
-            <span class="lab">성함 <span class="req-mark">필수</span></span>
-            <input class="inp" id="name" type="text" placeholder="예: 김민수" autocomplete="name" required>
+          <label class="field" for="name">
+            <span class="lab">성함</span>
+            <input class="inp" id="name" type="text" placeholder="예: 김민수" autocomplete="name">
           </label>
-          <label class="field" for="phone" style="margin-top:0">
-            <span class="lab">연락처 <span class="req-mark">필수</span></span>
+          <label class="field" for="phone">
+            <span class="lab">연락처<span class="star">*</span></span>
             <input class="inp" id="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" required>
           </label>
         </div>
-        <p class="err" id="err4" role="alert">성함과 연락처를 적어 주세요.</p>
+        <p class="err" id="err4" role="alert">연락처를 적어 주세요.</p>
       </section>
 
-      <!-- 05 -->
+      <!-- 예산·시기·메모 -->
       <section class="step" id="step5" aria-labelledby="t5">
         <div class="step-head">
-          <span class="step-no">05</span>
-          <h3 class="step-title" id="t5">예산·일정·세부 내용</h3>
+          <h3 id="t5">예산 · 시기 · 메모</h3>
           <span class="tag opt">선택</span>
         </div>
-        <p class="step-desc">아는 만큼만 적어 주세요. 비워 두셔도 접수됩니다.</p>
 
         <div class="cond" id="leaseBlock" hidden>
           <div class="cond-head">
             <strong id="leaseTitle">임대 조건</strong>
             <span class="tag opt">선택</span>
           </div>
-          <p class="cond-note" id="leaseNote">받으실 보증금과 월세를 적어 주세요.</p>
           <div class="grid2">
-            <label class="field" for="deposit" style="margin-top:0">
+            <label class="field" for="deposit">
               <span class="lab">보증금</span>
-              <input class="inp" id="deposit" type="text" inputmode="numeric" placeholder="예: 5,000만 원" autocomplete="off">
+              <input class="inp" id="deposit" type="text" inputmode="numeric" placeholder="예: 5,000만" autocomplete="off">
             </label>
-            <label class="field" for="rent" style="margin-top:0">
+            <label class="field" for="rent">
               <span class="lab">월세</span>
-              <input class="inp" id="rent" type="text" inputmode="numeric" placeholder="예: 300만 원" autocomplete="off">
+              <input class="inp" id="rent" type="text" inputmode="numeric" placeholder="예: 300만" autocomplete="off">
             </label>
           </div>
         </div>
 
-        <label class="field" for="budget">
-          <span class="lab">예산·투자 규모 <span class="soft">선택</span></span>
-          <input class="inp" id="budget" type="text" placeholder="예: 10억 원 내외 / 보증금 5천·월 300" autocomplete="off">
-        </label>
-
-        <label class="field" for="timing">
-          <span class="lab">희망 시기 <span class="soft">선택</span></span>
-          <select class="inp" id="timing">
-            <option value="">선택해 주세요</option>
-            <option value="가능한 빨리">가능한 빨리</option>
-            <option value="1~3개월 내">1~3개월 내</option>
-            <option value="3~6개월 내">3~6개월 내</option>
-            <option value="시기 미정">시기 미정</option>
-          </select>
-        </label>
+        <div class="grid2">
+          <label class="field" for="budget">
+            <span class="lab">예산</span>
+            <input class="inp" id="budget" type="text" placeholder="예: 10억 내외" autocomplete="off">
+          </label>
+          <label class="field" for="timing">
+            <span class="lab">희망 시기</span>
+            <select class="inp" id="timing">
+              <option value="">선택</option>
+              <option value="가능한 빨리">가능한 빨리</option>
+              <option value="1~3개월 내">1~3개월 내</option>
+              <option value="3~6개월 내">3~6개월 내</option>
+              <option value="시기 미정">시기 미정</option>
+            </select>
+          </label>
+        </div>
 
         <label class="field" for="memo">
-          <span class="lab">상담 내용 <span class="soft">선택</span></span>
-          <textarea class="inp" id="memo" maxlength="800" placeholder="궁금하신 점이나 상황을 편하게 적어 주세요.&#10;예: 논현동 20년 된 상가 건물 매도 시세가 궁금합니다."></textarea>
+          <textarea class="inp" id="memo" maxlength="800" rows="2" placeholder="궁금하신 점이나 상황을 적어 주세요. (선택)"></textarea>
         </label>
       </section>
+
       <div class="submit-wrap">
         <button class="btn btn-primary" type="submit" id="submitBtn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg>
           <span id="submitLabel">상담 신청 완료</span>
         </button>
-        <p class="form-note">성함과 연락처만 있으면 됩니다. 누르는 순간 이상호 실장에게 바로 접수됩니다.</p>
+        <p class="form-note">누르는 순간 이상호 실장에게 바로 접수됩니다.</p>
       </div>
     </form>
 
@@ -696,7 +572,7 @@
           </a>
           <button class="btn btn-soft" type="button" data-copy-kakao>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
-            카톡 ID 복사
+            카톡 ID
           </button>
         </div>
         <button class="btn btn-line" type="button" id="againBtn">내용 수정해서 다시 접수</button>
@@ -706,10 +582,10 @@
     <!-- 접수 실패 -->
     <section class="result fail" id="failCard" hidden aria-live="assertive" aria-labelledby="failTitle">
       <div class="done-top">
-        <span class="done-ico" aria-hidden="true" style="font-size:17px;font-weight:800">!</span>
+        <span class="done-ico" aria-hidden="true" style="font-size:16px;font-weight:800">!</span>
         <div>
           <h3 id="failTitle">접수가 되지 않았습니다</h3>
-          <p>잠시 후 다시 눌러 주시거나, 아래 방법으로 바로 연락 주세요.</p>
+          <p>잠시 후 다시 눌러 주시거나, 전화·문자로 바로 연락 주세요.</p>
         </div>
       </div>
       <div class="res-actions">
@@ -719,7 +595,7 @@
         </a>
         <div class="btn-row">
           <button class="btn btn-line" type="button" data-copy-kakao>카톡 ID 복사</button>
-          <button class="btn btn-line" type="button" id="copyBtn">작성 내용 복사</button>
+          <button class="btn btn-line" type="button" id="copyBtn">내용 복사</button>
         </div>
         <a class="btn btn-soft" id="smsBtn" href="sms:01031513821">문자로 보내기</a>
       </div>
@@ -731,49 +607,15 @@
       <dl class="res-rows" id="failRows"></dl>
     </section>
 
-    <!-- 바로 연결 -->
-    <div class="connect">
-      <h3>바로 연락하셔도 됩니다</h3>
-      <p>급하시면 전화 주세요. 통화가 어려우면 문자·카톡으로 남겨 주셔도 됩니다.</p>
-      <div class="connect-grid">
-        <a class="cbtn" href="tel:01031513821">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
-          전화
-          <small>010-3151-3821</small>
-        </a>
-        <a class="cbtn" href="tel:0234445666">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h3l1.4 3.6-1.8 1.3a10.6 10.6 0 0 0 5 5l1.3-1.8 3.6 1.4v3a1.8 1.8 0 0 1-2 1.8A15.5 15.5 0 0 1 2.2 7.5 1.8 1.8 0 0 1 4 5.5Z"/><path d="M15 3.5a5.5 5.5 0 0 1 5.5 5.5"/></svg>
-          사무실
-          <small>02-3444-5666</small>
-        </a>
-        <button class="cbtn" type="button" data-copy-kakao>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
-          카톡 ID
-          <small>tkdgh3821</small>
-        </button>
-      </div>
-    </div>
-
     <footer class="foot">
       <b>신화공인중개사사무소</b> · 대표 박정주 · 등록번호 9250-11632<br>
-      서울 강남구 강남대로118길 70, 101호 (논현동 195번지 1층) · 대표전화 02-3444-5666<br>
-      본 페이지는 상담 접수를 돕기 위한 안내 페이지입니다. 입력하신 내용은 접수를 위해 이상호 실장의 메일로 전송되며, 따로 저장하지 않습니다.
+      서울 강남구 강남대로118길 70, 101호 (논현동 195번지 1층) · 02-3444-5666<br>
+      입력하신 내용은 접수를 위해 이상호 실장의 메일로 전송되며, 따로 저장하지 않습니다.
     </footer>
   </main>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<nav class="mbar" aria-label="빠른 연결">
-  <a class="m-call" href="tel:01031513821">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
-    전화 상담
-  </a>
-  <a class="m-sms" href="sms:01031513821">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.5-4.4A8.5 8.5 0 1 1 21 12Z"/></svg>
-    문자 상담
-  </a>
-</nav>
 
 <script>
 (function () {
@@ -785,7 +627,7 @@
   var PHONE = '01031513821';
   var KAKAO = 'tkdgh3821';
   var FORM_ENDPOINT = 'https://formsubmit.co/ajax/2191lsh@gmail.com';
-  var REQUIRED_TOTAL = 5;
+  var REQUIRED_TOTAL = 4;
 
   var form = $('#form');
   var doneCard = $('#doneCard');
@@ -857,10 +699,9 @@
     if (selectedRadio('purpose')) n++;
     if (selectedRadio('ptype')) n++;
     if (selectedRegions().length) n++;
-    if (val('name')) n++;
     if (isContact(val('phone'))) n++;
     $('#barFill').style.width = (n / REQUIRED_TOTAL * 100) + '%';
-    $('#progressText').textContent = '필수 ' + REQUIRED_TOTAL + '개 중 ' + n + '개 완료';
+    $('#progressText').textContent = '필수 ' + REQUIRED_TOTAL + '개 중 ' + n + '개';
   }
 
   /* ---------- lease conditional ---------- */
@@ -871,12 +712,9 @@
     block.hidden = !lease;
     if (lease) {
       $('#leaseTitle').textContent = (p === '임대') ? '임대 조건 (세 놓기)' : '임차 조건 (구하기)';
-      $('#leaseNote').textContent = (p === '임대')
-        ? '받으실 보증금과 월세를 적어 주세요. 비워 두셔도 됩니다.'
-        : '찾으시는 보증금과 월세를 적어 주세요. 비워 두셔도 됩니다.';
-      $('#budget').placeholder = '예: 보증금 5천·월 300 / 총 10억 원 내외';
+      $('#budget').placeholder = '예: 보증금 5천·월 300';
     } else {
-      $('#budget').placeholder = '예: 10억 원 내외 / 보증금 5천·월 300';
+      $('#budget').placeholder = '예: 10억 내외';
     }
   }
 
@@ -902,20 +740,15 @@
     setErr(2, 'err2', !t); if (!t) bad.push(2);
     setErr(3, 'err3', !r.length); if (!r.length) bad.push(3);
 
-    markField('name', !name);
     markField('phone', !isContact(phone));
-    var ok4 = !!name && isContact(phone);
+    var ok4 = isContact(phone);
     var err4 = $('#err4');
     $('#step4').classList.toggle('invalid', !ok4);
     err4.classList.toggle('show', !ok4);
     if (!ok4) {
-      err4.textContent = (!name && !phone)
-        ? '성함과 연락처를 적어 주세요.'
-        : (!name
-          ? '성함을 적어 주세요.'
-          : (!phone
-            ? '연락처를 적어 주세요.'
-            : '연락처를 다시 확인해 주세요. (예: 010-1234-5678)'));
+      err4.textContent = !phone
+        ? '연락처를 적어 주세요. (성함은 비워 두셔도 됩니다)'
+        : '연락처를 다시 확인해 주세요. (예: 010-1234-5678)';
       bad.push(4);
     }
 
@@ -924,7 +757,7 @@
       var target = $('#step' + first);
       target.scrollIntoView({ behavior: 'smooth', block: 'center' });
       var focusEl = (first === 4)
-        ? (!name ? $('#name') : $('#phone'))
+        ? (isContact(phone) ? $('#name') : $('#phone'))
         : target.querySelector('input');
       if (focusEl) { setTimeout(function () { focusEl.focus({ preventScroll: true }); }, 320); }
       if (first === 4) toast(err4.textContent);
@@ -955,7 +788,7 @@
     var memo = val('memo');
 
     var rows = [
-      ['성함', name],
+      ['성함', name || '-'],
       ['연락처', phone],
       ['상담 목적', purpose],
       ['관심 매물', ptype],
@@ -980,7 +813,7 @@
       '_subject': '[신화부동산 상담] ' + purpose + ' · ' + ptype + ' (' + (regionText || detail) + ')',
       '_template': 'table',
       '_captcha': 'false',
-      '성함': name,
+      '성함': name || '-',
       '연락처': phone,
       '상담 목적': purpose,
       '관심 매물': ptype,
@@ -1153,7 +986,6 @@
 
   form.addEventListener('input', function (e) {
     updateProgress();
-    if (e.target.id === 'name') { if (val('name')) { markField('name', false); $('#err4').classList.remove('show'); } }
     if (e.target.id === 'phone') { if (isContact(val('phone'))) { markField('phone', false); $('#err4').classList.remove('show'); } }
   });
 
@@ -1162,7 +994,7 @@
   if (brandMore) {
     if (window.matchMedia('(max-width:980px)').matches) brandMore.open = false;
     window.addEventListener('resize', function () {
-      if (window.matchMedia('(min-width:981px)').matches) brandMore.open = true;
+      if (window.matchMedia('(min-width:981px)').matches && !brandMore.open) brandMore.open = true;
     });
   }
 

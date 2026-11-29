@@ -5,11 +5,17 @@
 var q = new URLSearchParams(location.search);
 var w = parseInt(q.get('w'), 10) || 390;
 var h = parseInt(q.get('h'), 10) || 844;
+var y = parseInt(q.get('y'), 10) || 0;
 var f = document.createElement('iframe');
 f.src = './index.html';
 f.style.width = w + 'px';
 f.style.height = h + 'px';
 f.setAttribute('width', w); f.setAttribute('height', h);
+f.onload = function () {
+  setTimeout(function () {
+    try { f.contentWindow.scrollTo({ top: y, behavior: 'instant' }); } catch (e) { f.contentDocument.documentElement.scrollTop = y; }
+  }, 300);
+};
 document.body.appendChild(f);
 </script>
 </body></html>

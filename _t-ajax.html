@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>ajax variants</title>
+<style>body{font:15px system-ui;padding:20px}button{font-size:15px;padding:8px 12px;margin:4px}pre{background:#f4f4f4;padding:10px;white-space:pre-wrap}</style>
+</head><body>
+<h3>AJAX variants test</h3>
+<button id="a">A: JSON + Accept</button>
+<button id="b">B: text/plain JSON</button>
+<button id="c">C: form-urlencoded</button>
+<pre id="out">-</pre>
+<script>
+var URL_A = 'https://formsubmit.co/ajax/2191lsh@gmail.com';
+function show(tag, msg){ document.getElementById('out').textContent = tag + ' @ ' + new Date().toLocaleTimeString() + '\n' + msg; }
+function data(tag){ return {'_subject':'[신화부동산 상담] ajax-test-'+tag,'_template':'table','_captcha':'false','성함':'테스트-'+tag,'연락처':'010-0000-0000','상담 목적':'매수','관심 매물':'아파트','관심 지역':'강남구'}; }
+document.getElementById('a').onclick = function(){
+  show('A','sending...');
+  fetch(URL_A,{method:'POST',mode:'cors',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data('A'))})
+    .then(function(r){return r.text().then(function(t){show('A','status '+r.status+'\n'+t.slice(0,400));});})
+    .catch(function(e){show('A','ERROR '+e.message);});
+};
+document.getElementById('b').onclick = function(){
+  show('B','sending...');
+  fetch(URL_A,{method:'POST',mode:'cors',headers:{'Content-Type':'text/plain;charset=UTF-8','Accept':'application/json'},body:JSON.stringify(data('B'))})
+    .then(function(r){return r.text().then(function(t){show('B','status '+r.status+'\n'+t.slice(0,400));});})
+    .catch(function(e){show('B','ERROR '+e.message);});
+};
+document.getElementById('c').onclick = function(){
+  show('C','sending...');
+  var p = new URLSearchParams(); var d = data('C'); for (var k in d) p.append(k, d[k]);
+  fetch(URL_A,{method:'POST',mode:'cors',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8','Accept':'application/json'},body:p.toString()})
+    .then(function(r){return r.text().then(function(t){show('C','status '+r.status+'\n'+t.slice(0,400));});})
+    .catch(function(e){show('C','ERROR '+e.message);});
+};
+</script>
+</body></html>

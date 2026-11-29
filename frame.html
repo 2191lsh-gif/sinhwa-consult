@@ -16,6 +16,7 @@
   var f = document.getElementById('f');
   f.style.width = w + 'px';
   f.style.height = h + 'px';
+  f.src = 'index.html?v=' + (p.get('v') || Date.now());
 </script>
 </body>
 </html>

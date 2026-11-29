@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>신화공인중개사사무소 · 부동산 상담 | 논현동</title>
-<meta name="description" content="강남·논현동 부동산 상담. 매수·매도·임대·임차 상담을 3분 만에 정리해 문자로 바로 보내세요. 신화공인중개사사무소 이상호 실장.">
+<meta name="description" content="강남·논현동 부동산 상담. 체크하고 성함·연락처만 남기면 이상호 실장에게 바로 접수됩니다. 신화공인중개사사무소.">
 <meta name="theme-color" content="#0F2744">
 <meta property="og:type" content="website">
 <meta property="og:title" content="신화공인중개사사무소 · 부동산 상담">
-<meta property="og:description" content="매수·매도·임대·임차 상담을 3분 만에 정리해 문자로 바로 보내세요. 서울 강남구 논현동 195번지 1층, 이상호 실장.">
+<meta property="og:description" content="체크하고 성함·연락처만 남기면 이상호 실장에게 바로 접수됩니다. 서울 강남구 논현동 195번지 1층, 신화공인중개사사무소.">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2744'/%3E%3Cpath d='M20 46V26l12-8 12 8v20' fill='none' stroke='%23C8A45C' stroke-width='3.2' stroke-linejoin='round'/%3E%3Cpath d='M28 46V36h8v10' fill='none' stroke='%23C8A45C' stroke-width='3.2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -288,6 +288,47 @@
   .manual{margin:0 18px 16px}
   .manual textarea{min-height:150px;font-size:13px;line-height:1.6}
 
+  /* ---------- 접수 완료 / 실패 카드 ---------- */
+  .req-mark{
+    display:inline-block;font-size:10px;font-weight:700;letter-spacing:0;vertical-align:1px;
+    color:#9A6B14;background:#FBF3E1;border:1px solid #F1E0BC;border-radius:999px;
+    padding:1px 6px;margin-left:5px
+  }
+  .inp.bad{border-color:#D8665A;box-shadow:0 0 0 3px rgba(192,57,43,.10)}
+  .btn[disabled]{opacity:.72;cursor:progress;box-shadow:none}
+  .btn[disabled]:active{transform:none}
+  .spin{
+    width:15px;height:15px;flex:0 0 15px;border-radius:50%;
+    border:2px solid rgba(255,255,255,.35);border-top-color:#fff;
+    animation:spin .7s linear infinite
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .result{border-color:#CFE5D8}
+  .result.fail{border-color:#F0D9D4}
+  .done-top{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:19px 18px 16px;
+    background:linear-gradient(180deg,#F1FAF4,#FBFEFC);border-bottom:1px solid #DCEFE3
+  }
+  .done-ico{
+    width:36px;height:36px;flex:0 0 36px;border-radius:50%;
+    background:#1F6E45;color:#fff;display:flex;align-items:center;justify-content:center
+  }
+  .done-ico svg{width:19px;height:19px}
+  .done-top h3{margin:1px 0 4px;font-size:16.5px;font-weight:700;color:#14512F;letter-spacing:-.02em;line-height:1.35;word-break:keep-all}
+  .done-top p{margin:0;font-size:13px;line-height:1.58;color:#406B55;letter-spacing:-.01em;word-break:keep-all}
+  .result.fail .done-top{background:linear-gradient(180deg,#FDF4F2,#FFFBFA);border-bottom-color:#F3DDD8}
+  .result.fail .done-ico{background:#C0392B}
+  .result.fail .done-top h3{color:#8E2A20}
+  .result.fail .done-top p{color:#7A4A43}
+  .res-cap{
+    margin:15px 18px 0;font-size:10.5px;font-weight:700;letter-spacing:.13em;
+    text-transform:uppercase;color:#93A2B6
+  }
+  .res-cap + .res-rows{padding-top:2px}
+  .result .res-actions{padding-top:12px}
+
   .connect{
     margin-top:26px;border-top:1px solid var(--line-soft);padding-top:20px
   }
@@ -368,6 +409,11 @@
     .res-rows dd{font-size:13.5px}
     .res-head,.res-actions{padding-left:14px;padding-right:14px}
     .stale,.manual{margin-left:14px;margin-right:14px}
+    .done-top{padding:17px 14px 14px;gap:10px}
+    .done-ico{width:32px;height:32px;flex:0 0 32px}
+    .done-ico svg{width:17px;height:17px}
+    .done-top h3{font-size:15.5px}
+    .res-cap{margin-left:14px;margin-right:14px}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
@@ -397,9 +443,9 @@
 
     <p class="hero-eyebrow">Shinhwa Realty · Since 2009</p>
 
-    <h1>부동산 상담,<br>필요한 내용부터<br>정리해 보세요</h1>
+    <h1>부동산 상담,<br>체크하고 연락처만<br>남기면 접수됩니다</h1>
 
-    <p class="lead">매수·매도·임대·임차, 목적과 관심 지역만 고르면 <strong>상담에 필요한 내용을 한 장으로</strong> 정리해 드립니다. 정리된 내용을 문자로 보내 주시면 확인 후 바로 연락드립니다.</p>
+    <p class="lead">매수·매도·임대·임차, 목적과 관심 지역을 고르고 <strong>성함·연락처만 남겨 주세요.</strong> 이상호 실장에게 바로 접수되고, 확인 후 빠르게 연락드립니다.</p>
 
     <div class="quick" aria-label="빠른 연결">
       <a class="qb" href="tel:01031513821">
@@ -471,16 +517,16 @@
   <main class="panel" id="consult">
     <div class="panel-head">
       <div>
-        <div class="eyebrow">상담 내용 작성</div>
+        <div class="eyebrow">상담 신청</div>
         <h2>어떤 상담이 필요하신가요?</h2>
       </div>
-      <div class="step-counter" aria-hidden="true">01 – 04</div>
+      <div class="step-counter" aria-hidden="true">01 – 05</div>
     </div>
-    <p class="panel-sub">필수 3개만 고르면 정리됩니다. 나머지는 아는 만큼만 적어 주세요.</p>
+    <p class="panel-sub">체크하고 연락처만 남기시면 이상호 실장에게 바로 접수됩니다.</p>
 
     <div class="progress" aria-hidden="true">
       <div class="bar"><i id="barFill"></i></div>
-      <span id="progressText">필수 3개 중 0개 선택</span>
+      <span id="progressText">필수 5개 중 0개 완료</span>
     </div>
 
     <form id="form" novalidate>
@@ -550,10 +596,32 @@
       <section class="step" id="step4" aria-labelledby="t4">
         <div class="step-head">
           <span class="step-no">04</span>
-          <h3 class="step-title" id="t4">예산·일정·세부 내용</h3>
+          <h3 class="step-title" id="t4">성함 · 연락처</h3>
+          <span class="tag req">필수</span>
+        </div>
+        <p class="step-desc">회신드릴 곳입니다. 휴대전화 번호나 카톡 ID 중 편한 것으로 적어 주세요.</p>
+
+        <div class="grid2">
+          <label class="field" for="name" style="margin-top:0">
+            <span class="lab">성함 <span class="req-mark">필수</span></span>
+            <input class="inp" id="name" type="text" placeholder="예: 김민수" autocomplete="name" required>
+          </label>
+          <label class="field" for="phone" style="margin-top:0">
+            <span class="lab">연락처 <span class="req-mark">필수</span></span>
+            <input class="inp" id="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" required>
+          </label>
+        </div>
+        <p class="err" id="err4" role="alert">성함과 연락처를 적어 주세요.</p>
+      </section>
+
+      <!-- 05 -->
+      <section class="step" id="step5" aria-labelledby="t5">
+        <div class="step-head">
+          <span class="step-no">05</span>
+          <h3 class="step-title" id="t5">예산·일정·세부 내용</h3>
           <span class="tag opt">선택</span>
         </div>
-        <p class="step-desc">아는 만큼만 적어 주세요. 나중에 조정하시면 됩니다.</p>
+        <p class="step-desc">아는 만큼만 적어 주세요. 비워 두셔도 접수됩니다.</p>
 
         <div class="cond" id="leaseBlock" hidden>
           <div class="cond-head">
@@ -578,26 +646,15 @@
           <input class="inp" id="budget" type="text" placeholder="예: 10억 원 내외 / 보증금 5천·월 300" autocomplete="off">
         </label>
 
-        <div class="grid2">
-          <label class="field" for="timing">
-            <span class="lab">희망 시기 <span class="soft">선택</span></span>
-            <select class="inp" id="timing">
-              <option value="">선택해 주세요</option>
-              <option value="가능한 빨리">가능한 빨리</option>
-              <option value="1~3개월 내">1~3개월 내</option>
-              <option value="3~6개월 내">3~6개월 내</option>
-              <option value="시기 미정">시기 미정</option>
-            </select>
-          </label>
-          <label class="field" for="name">
-            <span class="lab">성함 <span class="soft">선택</span></span>
-            <input class="inp" id="name" type="text" placeholder="예: 김민수" autocomplete="name">
-          </label>
-        </div>
-
-        <label class="field" for="phone">
-          <span class="lab">연락처 <span class="soft">선택</span></span>
-          <input class="inp" id="phone" type="tel" inputmode="tel" placeholder="예: 010-0000-0000" autocomplete="tel">
+        <label class="field" for="timing">
+          <span class="lab">희망 시기 <span class="soft">선택</span></span>
+          <select class="inp" id="timing">
+            <option value="">선택해 주세요</option>
+            <option value="가능한 빨리">가능한 빨리</option>
+            <option value="1~3개월 내">1~3개월 내</option>
+            <option value="3~6개월 내">3~6개월 내</option>
+            <option value="시기 미정">시기 미정</option>
+          </select>
         </label>
 
         <label class="field" for="memo">
@@ -605,53 +662,74 @@
           <textarea class="inp" id="memo" maxlength="800" placeholder="궁금하신 점이나 상황을 편하게 적어 주세요.&#10;예: 논현동 20년 된 상가 건물 매도 시세가 궁금합니다."></textarea>
         </label>
       </section>
-
       <div class="submit-wrap">
-        <button class="btn btn-primary" type="submit" id="summarizeBtn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h9l5 5v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/><path d="M13 4v6h6"/><path d="M8 14h8M8 17.5h5"/></svg>
-          상담 내용 정리하기
+        <button class="btn btn-primary" type="submit" id="submitBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.7-5"/></svg>
+          <span id="submitLabel">상담 신청 완료</span>
         </button>
-        <p class="form-note">입력한 내용은 이 화면에서만 쓰이고, 정리하기 전에는 어디에도 전송되지 않습니다.</p>
+        <p class="form-note">성함과 연락처만 있으면 됩니다. 누르는 순간 이상호 실장에게 바로 접수됩니다.</p>
       </div>
     </form>
 
-    <!-- 정리 결과 -->
-    <section class="result" id="result" hidden aria-live="polite" aria-labelledby="resTitle">
-      <div class="res-head">
-        <h3 id="resTitle">상담 내용 정리</h3>
-        <span class="ok">정리 완료</span>
+    <!-- 접수 완료 -->
+    <section class="result" id="doneCard" hidden aria-live="polite" aria-labelledby="doneTitle">
+      <div class="done-top">
+        <span class="done-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.6 4.4 4.4L19 7"/></svg>
+        </span>
+        <div>
+          <h3 id="doneTitle">상담 신청이 접수되었습니다!</h3>
+          <p>이상호 실장이 확인 후 빠르게 연락드리겠습니다.</p>
+        </div>
       </div>
-      <p class="stale" id="stale">내용이 바뀌었어요. [상담 내용 정리하기]를 한 번 더 눌러 주세요.</p>
-      <dl class="res-rows" id="resRows"></dl>
+      <p class="res-cap">접수 내역</p>
+      <dl class="res-rows" id="doneRows"></dl>
       <div class="res-actions">
-        <button class="btn btn-primary" type="button" id="copyBtn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 6.5V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h1.5"/></svg>
-          내용 복사하기
-        </button>
-        <a class="btn btn-line" id="smsBtn" href="sms:01031513821">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.5-4.4A8.5 8.5 0 1 1 21 12Z"/></svg>
-          문자로 바로 보내기
-        </a>
         <div class="btn-row">
-          <a class="btn btn-soft" id="callBtn" href="tel:01031513821">
+          <a class="btn btn-soft" href="tel:01031513821">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
             전화 걸기
           </a>
-          <button class="btn btn-soft" type="button" id="kakaoBtn">
+          <button class="btn btn-soft" type="button" data-copy-kakao>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
             카톡 ID 복사
           </button>
         </div>
+        <button class="btn btn-line" type="button" id="againBtn">내용 수정해서 다시 접수</button>
+      </div>
+    </section>
+
+    <!-- 접수 실패 -->
+    <section class="result fail" id="failCard" hidden aria-live="assertive" aria-labelledby="failTitle">
+      <div class="done-top">
+        <span class="done-ico" aria-hidden="true" style="font-size:17px;font-weight:800">!</span>
+        <div>
+          <h3 id="failTitle">접수가 되지 않았습니다</h3>
+          <p>잠시 후 다시 눌러 주시거나, 아래 방법으로 바로 연락 주세요.</p>
+        </div>
+      </div>
+      <div class="res-actions">
+        <a class="btn btn-primary" href="tel:01031513821">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
+          전화 걸기 · 010-3151-3821
+        </a>
+        <div class="btn-row">
+          <button class="btn btn-line" type="button" data-copy-kakao>카톡 ID 복사</button>
+          <button class="btn btn-line" type="button" id="copyBtn">작성 내용 복사</button>
+        </div>
+        <a class="btn btn-soft" id="smsBtn" href="sms:01031513821">문자로 보내기</a>
       </div>
       <div class="manual" id="manual" hidden>
         <label class="lab" for="manualText">아래 내용을 길게 눌러 직접 복사해 주세요</label>
         <textarea class="inp" id="manualText" readonly></textarea>
       </div>
+      <p class="res-cap">작성한 내용</p>
+      <dl class="res-rows" id="failRows"></dl>
     </section>
 
     <!-- 바로 연결 -->
     <div class="connect">
-      <h3>정리 없이 바로 연락하셔도 됩니다</h3>
+      <h3>바로 연락하셔도 됩니다</h3>
       <p>급하시면 전화 주세요. 통화가 어려우면 문자·카톡으로 남겨 주셔도 됩니다.</p>
       <div class="connect-grid">
         <a class="cbtn" href="tel:01031513821">
@@ -675,7 +753,7 @@
     <footer class="foot">
       <b>신화공인중개사사무소</b> · 대표 박정주 · 등록번호 9250-11632<br>
       서울 강남구 강남대로118길 70, 101호 (논현동 195번지 1층) · 대표전화 02-3444-5666<br>
-      본 페이지는 상담 접수를 돕기 위한 안내 페이지입니다. 입력한 내용은 서버에 저장되지 않습니다.
+      본 페이지는 상담 접수를 돕기 위한 안내 페이지입니다. 입력하신 내용은 접수를 위해 이상호 실장의 메일로 전송되며, 따로 저장하지 않습니다.
     </footer>
   </main>
 </div>
@@ -702,17 +780,23 @@
 
   var PHONE = '01031513821';
   var KAKAO = 'tkdgh3821';
+  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/2191lsh@gmail.com';
+  var REQUIRED_TOTAL = 5;
+
   var form = $('#form');
-  var resultBox = $('#result');
-  var resRows = $('#resRows');
-  var stale = $('#stale');
+  var doneCard = $('#doneCard');
+  var failCard = $('#failCard');
+  var doneRows = $('#doneRows');
+  var failRows = $('#failRows');
   var manual = $('#manual');
   var manualText = $('#manualText');
   var smsBtn = $('#smsBtn');
+  var submitBtn = $('#submitBtn');
+  var submitLabel = $('#submitLabel');
   var toastEl = $('#toast');
   var toastTimer = null;
+  var sending = false;
   var summaryText = '';
-  var hasSummary = false;
 
   /* ---------- helpers ---------- */
   function selectedRadio(name) {
@@ -723,6 +807,14 @@
     return $$('input[name="region"]:checked', form).map(function (i) { return i.value; });
   }
   function val(id) { return ($('#' + id).value || '').trim(); }
+  function digitsOf(v) { return String(v).replace(/[^0-9]/g, ''); }
+
+  /* 휴대전화 번호 또는 카톡 ID */
+  function isContact(v) {
+    if (!v) return false;
+    if (/^[0-9+\-\s().]+$/.test(v)) return digitsOf(v).length >= 9;
+    return v.length >= 3;
+  }
 
   function toast(msg) {
     toastEl.textContent = msg;
@@ -761,8 +853,10 @@
     if (selectedRadio('purpose')) n++;
     if (selectedRadio('ptype')) n++;
     if (selectedRegions().length) n++;
-    $('#barFill').style.width = (n / 3 * 100) + '%';
-    $('#progressText').textContent = '필수 3개 중 ' + n + '개 선택';
+    if (val('name')) n++;
+    if (isContact(val('phone'))) n++;
+    $('#barFill').style.width = (n / REQUIRED_TOTAL * 100) + '%';
+    $('#progressText').textContent = '필수 ' + REQUIRED_TOTAL + '개 중 ' + n + '개 완료';
   }
 
   /* ---------- lease conditional ---------- */
@@ -786,10 +880,10 @@
   function setErr(stepId, errId, on) {
     $('#step' + stepId).classList.toggle('invalid', on);
     $('#' + errId).classList.toggle('show', on);
-    if (on) {
-      var inputs = $$('input[type="radio"],input[type="checkbox"]', $('#step' + stepId));
-      inputs.forEach(function (i) { i.setAttribute('aria-invalid', 'true'); });
-    }
+  }
+  function markField(id, bad) {
+    var el = $('#' + id);
+    if (el) el.classList.toggle('bad', !!bad);
   }
 
   function validate() {
@@ -797,14 +891,39 @@
     var p = selectedRadio('purpose');
     var t = selectedRadio('ptype');
     var r = selectedRegions();
+    var name = val('name');
+    var phone = val('phone');
+
     setErr(1, 'err1', !p); if (!p) bad.push(1);
     setErr(2, 'err2', !t); if (!t) bad.push(2);
     setErr(3, 'err3', !r.length); if (!r.length) bad.push(3);
+
+    markField('name', !name);
+    markField('phone', !isContact(phone));
+    var ok4 = !!name && isContact(phone);
+    var err4 = $('#err4');
+    $('#step4').classList.toggle('invalid', !ok4);
+    err4.classList.toggle('show', !ok4);
+    if (!ok4) {
+      err4.textContent = (!name && !phone)
+        ? '성함과 연락처를 적어 주세요.'
+        : (!name
+          ? '성함을 적어 주세요.'
+          : (!phone
+            ? '연락처를 적어 주세요.'
+            : '연락처를 다시 확인해 주세요. (예: 010-1234-5678)'));
+      bad.push(4);
+    }
+
     if (bad.length) {
-      var target = $('#step' + bad[0]);
+      var first = bad[0];
+      var target = $('#step' + first);
       target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      var firstInput = target.querySelector('input');
-      if (firstInput) { setTimeout(function () { firstInput.focus({ preventScroll: true }); }, 320); }
+      var focusEl = (first === 4)
+        ? (!name ? $('#name') : $('#phone'))
+        : target.querySelector('input');
+      if (focusEl) { setTimeout(function () { focusEl.focus({ preventScroll: true }); }, 320); }
+      if (first === 4) toast(err4.textContent);
       return false;
     }
     return true;
@@ -814,9 +933,10 @@
   function buildSummary() {
     var purpose = selectedRadio('purpose');
     var ptype = selectedRadio('ptype');
-    var regions = selectedRegions().join(', ');
+    var regions = selectedRegions();
     var detail = val('areaDetail');
-    var area = regions + (detail ? (regions ? ' / ' : '') + detail : '');
+    var regionText = regions.join('/');
+    var area = regions.join(', ') + (detail ? (regions.length ? ' / ' : '') + detail : '');
     var lease = '';
     if (purpose === '임대' || purpose === '임차') {
       var dep = val('deposit'), rent = val('rent');
@@ -824,21 +944,22 @@
         lease = (dep ? '보증금 ' + dep : '보증금 미정') + ' · ' + (rent ? '월세 ' + rent : '월세 미정');
       }
     }
+    var name = val('name');
+    var phone = val('phone');
+    var budget = val('budget');
+    var timing = $('#timing').value;
+    var memo = val('memo');
+
     var rows = [
+      ['성함', name],
+      ['연락처', phone],
       ['상담 목적', purpose],
       ['관심 매물', ptype],
       ['관심 지역', area]
     ];
     if (lease) rows.push(['임대 조건', lease]);
-    var budget = val('budget');
     if (budget) rows.push(['예산·규모', budget]);
-    var timing = $('#timing').value;
     if (timing) rows.push(['희망 시기', timing]);
-    var name = val('name');
-    if (name) rows.push(['성함', name]);
-    var phone = val('phone');
-    if (phone) rows.push(['연락처', phone]);
-    var memo = val('memo');
     if (memo) rows.push(['상담 내용', memo]);
 
     var lines = ['[신화공인중개사사무소 상담 요청]'];
@@ -850,12 +971,40 @@
         lines.push('· ' + r[0] + ' : ' + r[1]);
       }
     });
-    return { rows: rows, text: lines.join('\n') };
+
+    var payload = {
+      '_subject': '[신화부동산 상담] ' + purpose + ' · ' + ptype + ' (' + (regionText || detail) + ')',
+      '_template': 'table',
+      '_captcha': 'false',
+      '성함': name,
+      '연락처': phone,
+      '상담 목적': purpose,
+      '관심 매물': ptype,
+      '관심 지역': area,
+      '임대 조건': lease || '-',
+      '예산·규모': budget || '-',
+      '희망 시기': timing || '-',
+      '상담 내용': memo || '-',
+      '접수 시각': formatNow()
+    };
+
+    return { rows: rows, text: lines.join('\n'), payload: payload };
   }
 
-  function renderSummary(data) {
-    resRows.innerHTML = '';
-    data.rows.forEach(function (r) {
+  function formatNow() {
+    try {
+      return new Date().toLocaleString('ko-KR', {
+        timeZone: 'Asia/Seoul',
+        year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hour12: false
+      });
+    } catch (e) { return new Date().toISOString(); }
+  }
+
+  function renderRows(target, rows) {
+    if (!target) return;
+    target.innerHTML = '';
+    rows.forEach(function (r) {
       var wrap = document.createElement('div');
       var dt = document.createElement('dt');
       var dd = document.createElement('dd');
@@ -863,42 +1012,101 @@
       dd.textContent = r[1];
       wrap.appendChild(dt);
       wrap.appendChild(dd);
-      resRows.appendChild(wrap);
+      target.appendChild(wrap);
     });
+  }
+
+  /* ---------- button state ---------- */
+  function setBusy(on) {
+    if (!submitBtn) return;
+    submitBtn.disabled = on;
+    submitBtn.setAttribute('aria-busy', on ? 'true' : 'false');
+    submitBtn.classList.toggle('is-busy', on);
+    if (submitLabel) submitLabel.textContent = on ? '접수 중...' : '상담 신청 완료';
+  }
+
+  /* ---------- outcomes ---------- */
+  function showDone(data) {
+    renderRows(doneRows, data.rows);
+    form.hidden = true;
+    failCard.hidden = true;
+    doneCard.hidden = false;
+    sending = false;
+    setBusy(false);
+    try { doneCard.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { doneCard.scrollIntoView(); }
+    toast('상담 신청이 접수되었습니다');
+  }
+
+  function showFail(data) {
+    renderRows(failRows, data.rows);
     summaryText = data.text;
     manualText.value = data.text;
     manual.hidden = true;
-    stale.classList.remove('show');
-    resultBox.hidden = false;
-    hasSummary = true;
-
     var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
     smsBtn.setAttribute('href', 'sms:' + PHONE + (isIOS ? '&body=' : '?body=') + encodeURIComponent(data.text));
-    updateProgress();
+    failCard.hidden = false;
+    doneCard.hidden = true;
+    sending = false;
+    setBusy(false);
+    try { failCard.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { failCard.scrollIntoView(); }
+    toast('접수에 실패했습니다. 전화나 카톡으로 연락 주세요.');
   }
 
-  $('#summarizeBtn').addEventListener('click', function (e) {
-    e.preventDefault();
+  /* ---------- submit ---------- */
+  function submitConsult(e) {
+    if (e) e.preventDefault();
+    if (sending) return;
     if (!validate()) return;
-    var data = buildSummary();
-    renderSummary(data);
-    resultBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    $('#resTitle').setAttribute('tabindex', '-1');
-    setTimeout(function () { $('#resTitle').focus({ preventScroll: true }); }, 350);
-    toast('상담 내용을 정리했습니다');
-  });
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    $('#summarizeBtn').click();
-  });
+    var data = buildSummary();
+    sending = true;
+    setBusy(true);
+    failCard.hidden = true;
+    doneCard.hidden = true;
+
+    var controller = ('AbortController' in window) ? new AbortController() : null;
+    var timer = null;
+    if (controller) timer = setTimeout(function () { controller.abort(); }, 25000);
+
+    fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      mode: 'cors',
+      cache: 'no-store',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(data.payload),
+      signal: controller ? controller.signal : undefined
+    }).then(function (res) {
+      if (timer) clearTimeout(timer);
+      return res.text().then(function (txt) {
+        var json = null;
+        try { json = JSON.parse(txt); } catch (err) { json = null; }
+        return { ok: res.ok, status: res.status, json: json };
+      });
+    }).then(function (r) {
+      var ok = false;
+      if (r.json && typeof r.json === 'object') {
+        var s = r.json.success;
+        ok = (s === true || String(s).toLowerCase() === 'true');
+      }
+      if (!ok) throw new Error('submit_failed');
+      showDone(data);
+    }).catch(function () {
+      if (timer) clearTimeout(timer);
+      showFail(data);
+    });
+  }
+
+  form.addEventListener('submit', submitConsult);
 
   /* ---------- copy actions ---------- */
   $('#copyBtn').addEventListener('click', function () {
-    if (!hasSummary) return;
+    if (!summaryText) return;
     copyText(summaryText).then(function (ok) {
       if (ok) {
-        toast('복사 완료!');
+        toast('복사 완료! 문자에 붙여 넣어 주세요.');
         manual.hidden = true;
       } else {
         manual.hidden = false;
@@ -917,6 +1125,17 @@
     });
   });
 
+  /* ---------- again ---------- */
+  var againBtn = $('#againBtn');
+  if (againBtn) {
+    againBtn.addEventListener('click', function () {
+      doneCard.hidden = true;
+      form.hidden = false;
+      updateProgress();
+      try { $('#consult').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { $('#consult').scrollIntoView(); }
+    });
+  }
+
   /* ---------- live updates ---------- */
   form.addEventListener('change', function (e) {
     updateProgress();
@@ -926,15 +1145,13 @@
     }
     if (e.target.name === 'ptype') setErr(2, 'err2', false);
     if (e.target.name === 'region') setErr(3, 'err3', false);
-    if (hasSummary) stale.classList.add('show');
   });
 
   form.addEventListener('input', function (e) {
-    if (hasSummary && e.target.id !== 'manualText') stale.classList.add('show');
+    updateProgress();
+    if (e.target.id === 'name') { if (val('name')) { markField('name', false); $('#err4').classList.remove('show'); } }
+    if (e.target.id === 'phone') { if (isContact(val('phone'))) { markField('phone', false); $('#err4').classList.remove('show'); } }
   });
-
-  /* ---------- footer/tel sanity ---------- */
-  $('#callBtn').setAttribute('href', 'tel:' + PHONE);
 
   /* ---------- 사무소 정보 접기(모바일) ---------- */
   var brandMore = $('#brandMore');

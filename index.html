@@ -115,6 +115,8 @@
   .info-lab{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.42);font-weight:600;margin-bottom:1px}
   .info-val{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.86);word-break:keep-all;letter-spacing:-.01em}
   .info-val em{font-style:normal;color:rgba(255,255,255,.52);font-size:11.5px;display:block;margin-top:1px}
+  .info-val em a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(255,255,255,.28)}
+  .info-val em a:hover{color:#fff}
   .map-link{
     display:inline-flex;align-items:center;gap:3px;margin-top:3px;
     font-size:11.5px;font-weight:600;color:var(--gold);text-decoration:none;
@@ -369,10 +371,10 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.5-4.4A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14.2h4.5"/></svg>
         문자
       </a>
-      <button class="qb" type="button" data-copy-kakao>
+      <a class="qb" href="https://open.kakao.com/o/sEqbsjZi" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 오픈채팅 상담 (새 창)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
-        카톡 ID
-      </button>
+        카톡 상담
+      </a>
     </div>
 
     <details class="brand-more" id="brandMore" open>
@@ -401,7 +403,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
             <div>
               <div class="info-lab">연락처</div>
-              <div class="info-val">010-3151-3821<em>사무실 02-3444-5666 · 카톡 tkdgh3821</em></div>
+              <div class="info-val">010-3151-3821<em>사무실 02-3444-5666 · <a href="https://open.kakao.com/o/sEqbsjZi" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 오픈채팅 상담 (새 창)">카톡 tkdgh3821</a></em></div>
             </div>
           </div>
         </div>
@@ -581,10 +583,10 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.9 5.9l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7 2 2 0 0 1 6.6 3.5Z"/></svg>
             전화 걸기
           </a>
-          <button class="btn btn-soft" type="button" data-copy-kakao>
+          <a class="btn btn-soft" href="https://open.kakao.com/o/sEqbsjZi" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 오픈채팅 상담 (새 창)">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.2c0 3.9-3.8 7-8.5 7-1 0-2-.13-2.9-.38L5.2 19.4l1.1-3.06C4.6 15 3.5 13.2 3.5 11.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7Z"/></svg>
-            카톡 ID
-          </button>
+            카톡 상담
+          </a>
         </div>
         <button class="btn btn-line" type="button" id="againBtn">내용 수정해서 다시 접수</button>
       </div>
@@ -605,7 +607,7 @@
           전화 걸기 · 010-3151-3821
         </a>
         <div class="btn-row">
-          <button class="btn btn-line" type="button" data-copy-kakao>카톡 ID 복사</button>
+          <a class="btn btn-line" href="https://open.kakao.com/o/sEqbsjZi" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 오픈채팅 상담 (새 창)">카톡 상담</a>
           <button class="btn btn-line" type="button" id="copyBtn">내용 복사</button>
         </div>
         <a class="btn btn-soft" id="smsBtn" href="sms:01031513821">문자로 보내기</a>
@@ -637,7 +639,6 @@
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
   var PHONE = '01031513821';
-  var KAKAO = 'tkdgh3821';
   var FORM_ENDPOINT = 'https://formsubmit.co/ajax/2191lsh@gmail.com';
   var REQUIRED_TOTAL = 4;
 
@@ -946,14 +947,6 @@
         manualText.select();
         toast('직접 복사해 주세요. 내용을 길게 눌러 주세요.');
       }
-    });
-  });
-
-  $$('[data-copy-kakao]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      copyText(KAKAO).then(function (ok) {
-        toast(ok ? '카카오톡 ID 복사 완료! (tkdgh3821)' : '카카오톡 ID : tkdgh3821');
-      });
     });
   });
 

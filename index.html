@@ -164,6 +164,13 @@
   }
   .chip input:focus-visible + span{outline:2px solid #2C6DB5;outline-offset:2px}
   .chip:hover input:not(:checked) + span{border-color:#B9C7DA;background:#FAFCFE}
+  .chip.offer > span{border-color:#E6D6AE;background:#FDFAF2;color:#6A4E12;font-weight:600}
+  .chip.offer:hover input:not(:checked) + span{border-color:#D6BC82;background:#FBF4E3}
+  .offer-note{
+    display:flex;align-items:flex-start;gap:6px;margin:9px 0 0;
+    font-size:11px;line-height:1.5;color:#8A6A25;letter-spacing:-.01em;word-break:keep-all
+  }
+  .offer-note::before{content:"";flex:0 0 4px;width:4px;height:4px;border-radius:50%;background:#C8A45C;margin-top:7px}
 
   .field{display:block;margin-top:8px}
   .lab{display:block;font-size:11px;font-weight:700;color:#5A6B82;margin-bottom:3px;letter-spacing:-.01em}
@@ -319,7 +326,9 @@
     .panel{padding:20px 18px 18px;border-radius:16px}
   }
   @media (max-width:600px){
-    #step1 .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+    #step1 .chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+    #step1 .chip{grid-column:span 2}
+    #step1 .chip.offer{grid-column:span 3}
     #step2 .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
     #step3 .chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
     #step1 .chip > span,#step2 .chip > span,#step3 .chip > span{padding:0 4px;width:100%}
@@ -439,7 +448,10 @@
           <label class="chip"><input type="radio" name="purpose" value="임차"><span>임차</span></label>
           <label class="chip"><input type="radio" name="purpose" value="건물 매각"><span>건물매각</span></label>
           <label class="chip"><input type="radio" name="purpose" value="투자상담"><span>투자</span></label>
+          <label class="chip offer"><input type="radio" name="purpose" value="무료촬영 의뢰"><span>무료촬영 의뢰</span></label>
+          <label class="chip offer"><input type="radio" name="purpose" value="비공개 매칭"><span>비공개 매칭</span></label>
         </div>
+        <p class="offer-note">매도·임대 의뢰 시 쇼츠·블로그 무료촬영 또는 비공개 VVIP 매칭 선택 가능</p>
         <p class="err" id="err1" role="alert">상담 목적을 선택해 주세요.</p>
       </section>
 
